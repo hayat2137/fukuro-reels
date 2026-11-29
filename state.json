@@ -1,6 +1,6 @@
 {
-  "last_post_date": "2026-11-29",
-  "last_A_time": "18:00",
+  "last_post_date": "2026-11-30",
+  "last_A_time": "10:00",
   "themes": [
     {
       "date": "2026-11-05",
@@ -342,6 +342,20 @@
       "theme": "サンタの赤い服はコーラの広告からか昔からか（昔から、コーラの広告は1931年・赤いサンタは1906年の絵にも、Snopes／Coca-Cola社FAQ／AJC 2009、行事・文化の由来）",
       "time": "10:00",
       "video": "videos/2026-11-29/fukuro_santa.mp4"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "A",
+      "theme": "お酒を飲むと体は温まるか冷えるか（冷える、皮ふの血管が広がり約37度の体の中心から熱がにげる、Cleveland Clinic 2024／Live Science）",
+      "time": "10:00",
+      "video": "videos/2026-11-30/fukuro_osake.mp4"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "B",
+      "theme": "パスタのお湯の塩は早く沸かすためか味つけか（味つけ、水1kgに塩29.2gで沸点+0.5度、CRC Handbook／イリノイ大学Q&A・Southern Living 2024、料理の科学）",
+      "time": "18:00",
+      "video": "videos/2026-11-30/fukuro_pastashio.mp4"
     }
   ],
   "rejected_themes": [
